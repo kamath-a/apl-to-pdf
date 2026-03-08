@@ -1,0 +1,25 @@
+#apl-pdf-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  padding: 10px 18px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+#apl-pdf-btn:hover {
+  background: #1d4ed8;
+}
+
+@media print {
+  #apl-pdf-btn {
+    display: none !important;
+  }
+}
